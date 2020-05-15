@@ -8,8 +8,9 @@
 * [Are there many issues to fix?](./Home)
 
 [2. Candidate issues:](./Home)
-* [Issue #6221](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
-* [Issue #6224](./JabRef-::-Allow-merging-of-year-and-date-if-identical)
+* [Issue #6221](./https://github.com/JabRef/jabref/issues/6221)
+* [Issue #6224](./https://github.com/JabRef/jabref/issues/6224)
+* [Issue #6224](./https://github.com/JabRef/jabref/issues/6388)
 
 [3. Issues report:](./Home)
 * [Convert error dialogs to checkers in Group dialog](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
