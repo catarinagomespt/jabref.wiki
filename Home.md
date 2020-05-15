@@ -15,4 +15,4 @@
 * [Convert error dialogs to checkers in Group dialog](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
 * [Allow merging of year and date if identical](./JabRef-::-Allow-merging-of-year-and-date-if-identical)
 
-[4. Project Maintainability Status]
+[4. Project Maintainability Status](./Home)
