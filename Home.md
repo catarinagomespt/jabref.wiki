@@ -1,4 +1,11 @@
 #### [1. Project Description](./JabRef-::-Project-Description)
 #### [What is JabRef?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [How alive is the project?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [How important is it?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [What is it good for?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [What are the technologies involved?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [Is the project in a development phase or maintenance/evolution phase?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [Is the project in a development phase or maintenance/evolution phase?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [Are there many issues to fix?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
 
 #### [Issue 1](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
