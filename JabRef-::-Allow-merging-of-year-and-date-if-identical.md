@@ -1,4 +1,4 @@
-([#6624](https://github.com/JabRef/jabref/issues/6224))
+### ([#6624](https://github.com/JabRef/jabref/issues/6224))
 7th May 2020
 
 ## Context
