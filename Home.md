@@ -7,7 +7,7 @@
 * [Is the project in a development phase or maintenance/evolution phase?](./Home)
 * [Are there many issues to fix?](./Home)
 
-* [2. Candidate issues](./Home)
-* [3. Issues report](./Home)
-* [4. Project Maintainability Status](./Home)
+[2. Candidate issues](./Home)
+[3. Issues report](./Home)
+[4. Project Maintainability Status](./Home)
 
