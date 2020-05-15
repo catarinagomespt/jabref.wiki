@@ -8,7 +8,7 @@
 * [Are there many issues to fix?](./Home)
 
 [2. Candidate issues:](./Home)
-* [Issue #6221](./https://github.com/JabRef/jabref/issues/6221)
+* [Issue #6221](https://github.com/JabRef/jabref/issues/6221)
 * [Issue #6224](./https://github.com/JabRef/jabref/issues/6224)
 * [Issue #6388](./https://github.com/JabRef/jabref/issues/6388)
 
