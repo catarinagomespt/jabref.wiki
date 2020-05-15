@@ -1,4 +1,6 @@
-#### [PROJECT DESCRIPTION](./Home)
+#### [PROJECT DESCRIPTION](./JabRef-::-Project-Description)
 #### [CANDIDATE ISSUES](./Home)
 #### [ISSUES REPORT](./Home)
+* [Issue #6221](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+* [Issue #6224](./JabRef-::-Allow-merging-of-year-and-date-if-identical)
 #### [PROJECT MAINTAINABILITY STATUS](./Home)
