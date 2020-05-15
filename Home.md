@@ -7,5 +7,7 @@
 #### [1.6 - Is the project in a development phase or maintenance/evolution phase?](./Home)
 #### [1.7 - Are there many issues to fix?](./Home)
 
-#### [Issue 1](./Home)
+#### [2. Candidate issues](./Home)
+#### [3. Issues report](./Home)
+#### [4. Project Maintainability Status](./Home)
 
