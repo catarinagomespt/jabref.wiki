@@ -10,6 +10,7 @@
 [2. Candidate issues](./Home)
 
 [3. Issues report](./Home)
-
+* [JabRef :: Convert error dialogs to checkers in Group dialog](./Home#whatisjabref)
+* [JabRef :: Allow merging of year and date if identical](./Home#whatisjabref)
 [4. Project Maintainability Status](./Home)
 
