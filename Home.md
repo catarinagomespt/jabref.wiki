@@ -1,5 +1,5 @@
 [1. PROJECT DESCRIPTION:](./Home)
-* [What is JabRef?](JabRef-::-Project-Description)
+* [What is JabRef?](./JabRef-::-Project-Description)
 * [How alive is the project?](./Home)
 * [How important is it?](./Home)
 * [What is it good for?](./Home)
