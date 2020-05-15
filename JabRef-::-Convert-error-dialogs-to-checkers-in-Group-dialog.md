@@ -1,5 +1,4 @@
-# JabRef: Convert error dialogs to checkers in Group dialog ([#6621](https://github.com/JabRef/jabref/issues/6221))
-1st May 2020
+### ([#6621](https://github.com/JabRef/jabref/issues/6221)) | 1st May 2020
 
 ## Context
 
