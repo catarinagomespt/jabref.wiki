@@ -1,5 +1,5 @@
 #### [1. PROJECT DESCRIPTION:](./JabRef-::-Project-Description)
-#### [1.1 - What is JabRef?](./Home#whatisjabref)
+#### *[1.1 - What is JabRef?](./Home#whatisjabref)
 #### [1.2 - How alive is the project?](./Home)
 #### [1.3 - How important is it?](./Home)
 #### [1.4 - What is it good for?](./Home)
