@@ -146,7 +146,7 @@ It can be noticed that the field has two red marks. The one at the top of the fi
 
 ## Submit the fix
 
-![Uploading file..._ef7xdv4nf]()
+![](https://i.imgur.com/rAJvKXz.png)
 
 
 
