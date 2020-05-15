@@ -1,4 +1,4 @@
-[1. PROJECT DESCRIPTION:](./Home)
+**[1. PROJECT DESCRIPTION:](./Home)**
 * [What is JabRef?](./JabRef-::-Project-Description)
 * [How alive is the project?](./JabRef-::-Project-Description)
 * [How important is it?](./JabRef-::-Project-Description)
@@ -7,7 +7,7 @@
 * [Is the project in a development phase or maintenance/evolution phase?](./JabRef-::-Project-Description)
 * [Are there many issues to fix?](./JabRef-::-Project-Description)
 
-[2. Candidate issues:](./Home)
+**[2. Candidate issues:](./Home)**
 * [Issue #6221](https://github.com/JabRef/jabref/issues/6221)
 * [Issue #6224](https://github.com/JabRef/jabref/issues/6224)
 * [Issue #6388](https://github.com/JabRef/jabref/issues/6388)
