@@ -12,5 +12,6 @@
 [3. Issues report](./Home)
 * [Issue #6221 :: Convert error dialogs to checkers in Group dialog](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
 * [Issue #6224 :: Allow merging of year and date if identical](./JabRef-::-Allow-merging-of-year-and-date-if-identical)
+
 [4. Project Maintainability Status](./Home)
 
