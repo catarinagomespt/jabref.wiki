@@ -1,5 +1,4 @@
-### ([#6624](https://github.com/JabRef/jabref/issues/6224))
-7th May 2020
+### ([#6624](https://github.com/JabRef/jabref/issues/6224)) | 7th May 2020
 
 ## Context
 JabRef allows to keep the list of bibliographic reference entries organized and clean. The entries cleanup means to execute some actions in order to convert, reformat and normalize values as document identification, description and also the date fields. 
