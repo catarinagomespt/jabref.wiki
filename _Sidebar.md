@@ -1,4 +1,4 @@
-* [1. PROJECT DESCRIPTION:](./Home)
-* [2. Candidate issues:](./Home)
-* [3. Issues report:](./Home)
-* [4. Project Maintainability Status](./Home)
+* [PROJECT DESCRIPTION](./Home)
+* [CANDIDATE ISSUES](./Home)
+* [ISSUES REPORT](./Home)
+* [PROJECT MAINTAINABILITY STATUS](./Home)
