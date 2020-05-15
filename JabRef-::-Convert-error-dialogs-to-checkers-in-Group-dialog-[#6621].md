@@ -1,5 +1,3 @@
-### ([#6621](https://github.com/JabRef/jabref/issues/6221)) | 1st May 2020
-
 ## Context
 
 As a bibliographic reference manager, JabRef allows to organize the reference sources in groups. Thus, It is possible to have groups regarding specific subjects or projects in order for  users to access the references and easily select one.
