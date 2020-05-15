@@ -7,13 +7,12 @@
 * [Is the project in a development phase or maintenance/evolution phase?](./Home)
 * [Are there many issues to fix?](./Home)
 
-2. Candidate issues
+[2. Candidate issues:](./Home)
 * [Issue #6221](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
 * [Issue #6224](./JabRef-::-Allow-merging-of-year-and-date-if-identical)
 
-3. Issues report
+[3. Issues report:](./Home)
 * [Convert error dialogs to checkers in Group dialog](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
 * [Allow merging of year and date if identical](./JabRef-::-Allow-merging-of-year-and-date-if-identical)
 
-4. Project Maintainability Status
-
+[4. Project Maintainability Status]
