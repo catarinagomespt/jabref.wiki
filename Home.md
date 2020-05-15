@@ -8,3 +8,5 @@
 #### [1.7 - Are there many issues to fix?](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
 
 #### [Issue 1](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+
+[What is JabRef?](whatisjabref)
