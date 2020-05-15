@@ -7,5 +7,5 @@
 #### [1.6 - Is the project in a development phase or maintenance/evolution phase?](./Home)
 #### [1.7 - Are there many issues to fix?](./Home)
 
-#### [Issue 1](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+#### [Issue 1](./Home)
 
