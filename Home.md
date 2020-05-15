@@ -1,2 +1,2 @@
 ### [JabRef :: Project Description](./JabRef-::-Project-Description)
-### [Briefings](./2-::-Briefings)
+### [JabRef :: Convert error dialogs to checkers in Group dialog](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
