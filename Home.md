@@ -3,7 +3,7 @@
 
 **TABLE OF CONTENTS**
 
-**[1. PROJECT DESCRIPTION:](./JabRef::Project-Description)**
+**[1. PROJECT DESCRIPTION](./JabRef-::-Project-Description)**
 
 **[2. CANDIDATE ISSUES:](./Home)**
 * [Issue #6221](https://github.com/JabRef/jabref/issues/6221)
