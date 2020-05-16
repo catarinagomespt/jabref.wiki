@@ -3,7 +3,10 @@
 * [What is JabRef?](#What-is-JabRef)
 * [How alive is the project?](#how-alive-is-the-project)
 * [How important is it?](#how-important-is-it)
-* [link](https://github.com/catarinagomespt/jabref/wiki/JabRef-::-Project-Description#how-important-is-it)
+* [What is it good for?](what-is-it-good-for)
+* [What are the technologies involved?](#what-are-the-technologies-involved-programming-languages-libraries-desktop-vs-web-based-etc)
+* [Is the project in a development phase or maintenance/evolution phase?](#is-the-project-in-a-development-phase-or-maintenanceevolution-phase)
+* [Are there many issues to fix?](#are-there-many-issues-to-fix)
 
 ## What is JabRef?
 JabRef is an open source bibliography reference manager. It helps to collect and organize sources, such as articles and books using the native file format BibTeX which is  the standard LaTeX bibliography format. It allows generating automatically the bibliographies to incorporate in documents.
