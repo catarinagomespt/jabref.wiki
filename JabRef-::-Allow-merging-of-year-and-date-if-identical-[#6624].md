@@ -155,7 +155,7 @@ In order to solve the issue, we performed a thorough code understanding to ident
 
 ## Source code files
 The source files modified on this issue were:
-* new validations were added to the fields date, year and month:
+* New validations were added to the fields date, year and month:
     * ConvertToBiblatexCleanup.java
 * The Date class was modified. The Date class is a specific class of the JabRef project to deal with Date issues as conversion and validation:
     * Date.java
