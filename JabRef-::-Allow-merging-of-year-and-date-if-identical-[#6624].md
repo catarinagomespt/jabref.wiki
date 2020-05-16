@@ -50,9 +50,9 @@ A screenshot was also provided to help  in the identification of the steps neede
 The author of the issue also provided further information about the expected behavior of the date conversion. In the specification below, it is possible to see the data structure of the element, following the BibLatex standard, because It clearly shows which are the fields of the date conversion. 
 
 According to the example below, if the reference entry has the fields year and month, the values of these fields should be merged and then saved into a new field called date. 
-Input entry before the cleanup:
 
 ```java
+Input entry before the cleanup:
 @Article{bibtexkey,
   year         = {2020},
   month        = may,
