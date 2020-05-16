@@ -1,3 +1,4 @@
+#### [HOME](./Home)
 #### [PROJECT DESCRIPTION](./JabRef-::-Project-Description)
 #### [CANDIDATE ISSUES](./Home)
 * [Issue #6221](https://github.com/JabRef/jabref/issues/6221)
