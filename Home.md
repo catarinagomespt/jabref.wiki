@@ -13,7 +13,7 @@
 * [Issue #6388](https://github.com/JabRef/jabref/issues/6388)
 
 **[3. ISSUES REPORT:](./Home)**
-* [Convert error dialogs to checkers in Group dialog (#6221)](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog)
+* [Convert error dialogs to checkers in Group dialog (#6221)](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog-[%236621])
 * [Allow merging of year and date if identical (#6224)](./JabRef-::-Allow-merging-of-year-and-date-if-identical-[%236624])
 
 **[4. PROJECT MAINTAINABILITY STATUS](./Home)**
