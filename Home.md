@@ -1,7 +1,7 @@
 # JabRef
  ![](https://i.imgur.com/9U2XOZx.png) | **Graphical Java application for managing BibTeX and biblatex (.bib) databases**  
 
-**TABLE OF CONTENTS**
+## TABLE OF CONTENTS
 
 **[1. PROJECT DESCRIPTION](./JabRef-::-Project-Description)**
 
