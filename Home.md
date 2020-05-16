@@ -13,8 +13,8 @@
 * [Issue #6388](https://github.com/JabRef/jabref/issues/6388)
 
 **[3. PULL REQUEST:](./Home)**
-* [Issue #6221](https://github.com/JabRef/jabref/issues/6221)
-* [Issue #6224](https://github.com/JabRef/jabref/issues/6224)
+* [Issue #6221](https://github.com/JabRef/jabref/pull/6418)
+* [Issue #6224](https://github.com/JabRef/jabref/pull/6434)
 
 **[4. ISSUES REPORT:](./Home)**
 * [Convert error dialogs to checkers in Group dialog (#6221)](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog-[%236621])
