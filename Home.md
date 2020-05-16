@@ -1,7 +1,5 @@
 # JabRef
-#### Graphical Java application for managing BibTeX and biblatex (.bib) databases  
-
- ![](https://i.imgur.com/9U2XOZx.png) | I am text to the left  | 
+ ![](https://i.imgur.com/9U2XOZx.png) | #### Graphical Java application for managing BibTeX and biblatex (.bib) databases  
 
 **[1. PROJECT DESCRIPTION:](./Home)**
 * [What is JabRef?](./JabRef-::-Project-Description)
