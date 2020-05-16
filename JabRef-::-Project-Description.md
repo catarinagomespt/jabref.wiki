@@ -3,7 +3,7 @@
 * [What is JabRef?](#What-is-JabRef)
 * [How alive is the project?](#how-alive-is-the-project)
 * [How important is it?](#how-important-is-it)
-* [What is it good for?](what-is-it-good-for)
+* [What is it good for?](#what-is-it-good-for)
 * [What are the technologies involved?](#what-are-the-technologies-involved-programming-languages-libraries-desktop-vs-web-based-etc)
 * [Is the project in a development phase or maintenance/evolution phase?](#is-the-project-in-a-development-phase-or-maintenanceevolution-phase)
 * [Are there many issues to fix?](#are-there-many-issues-to-fix)
