@@ -1,3 +1,4 @@
+# JabRef
 **[1. PROJECT DESCRIPTION:](./Home)**
 * [What is JabRef?](./JabRef-::-Project-Description)
 * [How alive is the project?](./JabRef-::-Project-Description)
