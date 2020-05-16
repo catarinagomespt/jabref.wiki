@@ -1,6 +1,10 @@
 ## Context
+
 JabRef allows to keep the list of bibliographic reference entries organized and clean. The entries cleanup means to execute some actions in order to convert, reformat and normalize values as document identification, description and also the date fields. 
-As It was already mentioned before, the application supports bibtex and biblatex file formats which are used to describe and process lists of references, mostly in conjunction with LaTeX documents. JabRef keeps the data on bibliographic references using its own data structure based on Bibtext that allows to convert into Bibtext and Bilatex standards. One important feature related to reference cleanup is to deal with the format conversion and allowing the compatibility with these widely used reference formats.
+
+As It was already mentioned before, the application supports bibtex and biblatex file formats which are used to describe and process lists of references, mostly in conjunction with LaTeX documents.
+
+JabRef keeps the data on bibliographic references using its own data structure based on Bibtext that allows to convert into Bibtext and Bilatex standards. One important feature related to reference cleanup is to deal with the format conversion and allowing the compatibility with these widely used reference formats.
 
 ![](https://i.imgur.com/SmJOSFV.png)
 
