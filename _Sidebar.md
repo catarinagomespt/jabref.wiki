@@ -8,7 +8,7 @@
 * [Issue #6221](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog-[%236621])
 * [Issue #6224](./JabRef-::-Allow-merging-of-year-and-date-if-identical-[%236624])
 
-**[PULL REQUEST:](./Home)**
+#### [PULL REQUEST:](./Home)
 * [Issue #6221](https://github.com/JabRef/jabref/pull/6418)
 * [Issue #6224](https://github.com/JabRef/jabref/pull/6434)
 
