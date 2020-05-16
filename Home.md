@@ -2,8 +2,8 @@
  ![](https://i.imgur.com/9U2XOZx.png) | **Graphical Java application for managing BibTeX and biblatex (.bib) databases**  
 
 **[1. PROJECT DESCRIPTION:](./Home)**
-* [What is JabRef?](./JabRef-::-Project-Description)
-* [How alive is the project?](./JabRef-::-Project-Description)
+* [What is JabRef?](./JabRef-Project-Description::What-is-JabRef?)
+* [How alive is the project?](./JabRef-Project-Description::How-alive-is-the-project?)
 * [How important is it?](./JabRef-::-Project-Description)
 * [What is it good for?](./JabRef-::-Project-Description)
 * [What are the technologies involved?](./JabRef-::-Project-Description)
