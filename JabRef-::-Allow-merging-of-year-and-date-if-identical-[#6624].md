@@ -99,6 +99,7 @@ The criteria that the feature must meet in order to be accepted by the user were
 
 **Acceptance Criteria 1:**
 * If the month + year fields are equal to the month + year in the date field, the application must clear the month and the year.
+
 **Input:**
  date = "2020-05"
  month = "05"
@@ -111,10 +112,12 @@ The criteria that the feature must meet in order to be accepted by the user were
  
 **Acceptance Criteria 2:**
 * If the month field is different from the month in the date field, the application must do nothing
+
  **Input:**
  date = "2020-05"
  month = "04"
  year = "2020"
+
  **Output:**
  date = "2020-05"
  month = "04"
@@ -122,10 +125,12 @@ The criteria that the feature must meet in order to be accepted by the user were
  
 **Acceptance Criteria 3:**
 * If the year field is different from the year in the date field, the application must do nothing
+
  **Input:**
  date = "2020-05"
  month = "05"
  year = "2019"
+
  **Output:**
  date = "2020-05"
  month = "05"
@@ -133,10 +138,12 @@ The criteria that the feature must meet in order to be accepted by the user were
  
 **Acceptance Criteria 4:**
 * If the date field is empty, the application must set the date field with the year and the month values and then clear the month and year fields.
+
  **Input:**
  date = ""
  month = "05"
  year = "2020"
+
  **Output:**
  date = "2020-05"
  month = ""
