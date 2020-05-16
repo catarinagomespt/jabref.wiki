@@ -1,1 +1,1 @@
-Catarina Gomes | Diogo Melo | Rogério Carminé
+**Autores:** Catarina Gomes | Diogo Melo | Rogério Carminé
