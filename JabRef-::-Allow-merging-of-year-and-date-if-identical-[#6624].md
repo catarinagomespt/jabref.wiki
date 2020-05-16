@@ -12,10 +12,10 @@ JabRef keeps the data on bibliographic references using its own data structure b
 ## The Issue
 
 The issue is related to the reference data format, which can be Bibtex or Biblatex. These formats should follow the specification standards. Biblatex uses the date field and not year and month field like in Bibtex. JabRef therefore treats the year and month fields as alias to allow the conversion into Biblatex and Bibtex formats.
+
 The cleanup entries option menu in JabRef allows to merge the year and month field into date and additionally remove the fields afterward. However, the author of the issue identified the following situation: if the reference entry contains the fields date, month and year which refer to the identical date, the application should keep the field date and remove the fields year and month, but that was not the existing behavior.
 
 ![](https://i.imgur.com/oqHVFz1.png)
-
 
 In order to identify the issue clearly, the author of the issue provided the description and an example of the reference entry in BibLatex format, as shown in the specification above. It is possible to see the fields **date, month and year within the values:   date = {2016-01}, month = jan, year = {2016}.**
 
@@ -41,13 +41,11 @@ In order to identify the issue clearly, the author of the issue provided the des
 }
 ```
 
-
 A screenshot was also provided to help  in the identification of the steps needed to replicate the behavior, as shown in the figure below. It is possible to see the screen of cleanup entries. In this screen, there is an option called "convert to biblatex format", which allows to trigger the method that needs to be changed. 
 
 ![](https://i.imgur.com/p29t3EH.png)
 
 ![](https://i.imgur.com/MDwzMYy.png)
-
 
 The author of the issue also provided further information about the expected behavior of the date conversion. In the specification below, it is possible to see the data structure of the element, following the BibLatex standard, because It clearly shows which are the fields of the date conversion. 
 
@@ -363,11 +361,16 @@ The project already contains classes that support many basic operations, as retr
 ![](https://i.imgur.com/CHhxFvh.png)
 
 
-A pull request ([#6434](https://github.com/JabRef/jabref/pull/6434)) was submitted on the JabRef project’s GitHub and It was merged. 
+A pull request ([#6434](https://github.com/JabRef/jabref/pull/6434)) was submitted on the JabRef project’s GitHub and It was merged.
+
 Closing the issue was an extenuante and struggling process due to the lack of definition of what was intended at the beginning. Initially, we asked the author of the issue for a better explanation of the issue, who was promptly willing to help us. 
+
 Despite the definition of the issue’s acceptance criteria, the feedback we received was inaccurate and sometimes confusing. Each contributor was adding his contribution and adding more criteria to what was initially established.
+
 In the code review we were asked for some corrections and some contributors pointed out some paths due to our lack of knowledge of the existing code (specific architecture, use of design patterns, and business rules).
+
 JabRef reviewers suggested a class that allowed us to simplify the code we had developed. Not that our code was poorly implemented and did not comply with the requirements, but it became easier to interpret, and It could reuse the specific classes that provided the necessary methods to solve the issue.
+
 As a positive aspect, any request for clarification was answered quickly, perhaps because it was a recent issue. The help of Jabref collaborators was also quick and after just one week we were able to close our issue according to the defined requirements.
 
 ![](https://i.imgur.com/E7Ibqvk.png)
