@@ -13,4 +13,4 @@
 * [Issue #6221](./JabRef-::-Convert-error-dialogs-to-checkers-in-Group-dialog-[%236621])
 * [Issue #6224](./JabRef-::-Allow-merging-of-year-and-date-if-identical-[%236624])
 
-#### [PROJECT MAINTAINABILITY STATUS](./Home)
+#### [PROJECT MAINTAINABILITY STATUS](./Project-Maintainability-Status)
